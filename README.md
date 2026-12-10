@@ -62,4 +62,4 @@ class student_DBAdmin(admin.ModelAdmin):
 
 
 ## RESULT
-Thus the program for creating vehicle service Database using ORM hss been executed successfully.
+Thus the program for creating student service Database using ORM hss been executed successfully.
