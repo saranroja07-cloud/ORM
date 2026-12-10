@@ -31,7 +31,7 @@ Apply the migration files of the created app to the database
 Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
-'''
+~~~
 admin.py
 
 from django.contrib import admin
@@ -53,7 +53,7 @@ class student_DB(models.Model):
 class student_DBAdmin(admin.ModelAdmin):
     list_display=["Ref_No","Name","Dob"]
 
-'''
+~~~
 
 
 
